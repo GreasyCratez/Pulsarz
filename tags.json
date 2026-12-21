@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pulsarz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "formant",
+    "vocal",
+    "granular",
+    "polyphonic",
+    "experimental",
+    "bass",
+    "lead",
+    "pads"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
